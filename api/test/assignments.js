@@ -102,10 +102,10 @@ describe('Assignments', () => {
                                                                 })
                                                                 .end((err, res) => {
                                                                     fake.classroom3 = res.body;
+                                                                    done();
                                                                 });
                                                         });
                                                 });
-                                            done();
                                         });
                                 });
                         });
